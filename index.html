@@ -1,0 +1,322 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+  <title>Our Little Universe | Friends Tree</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <a class="brand" href="#">✦ Our Little Universe</a>
+
+  <nav>
+    <a href="#tree">Friends Tree</a>
+    <a href="#moments">Memories</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <button class="nav-add" id="navAdd">+ Add Friend</button>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+  <div class="eyebrow">
+    <span class="pulse"></span>
+    A PLACE FOR YOUR PEOPLE
+  </div>
+
+  <h1>
+    Some people make<br>
+    life <em>feel like magic.</em>
+  </h1>
+
+  <p class="hero-copy">
+    Every friendship is a little light.
+    Together, they make a beautiful universe.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#tree" class="primary-btn">
+      Explore Our Tree ↘
+    </a>
+
+    <button class="text-btn" id="surpriseBtn">
+      Give Me A Little Joy ✧
+    </button>
+  </div>
+
+  <div class="floating-word word-one">together</div>
+  <div class="floating-word word-two">forever-ish</div>
+  <div class="floating-word word-three">good times ✳</div>
+
+  <div class="scroll-note">
+    <span></span> SCROLL TO WANDER
+  </div>
+
+</section>
+
+
+<!-- FRIENDS TREE -->
+
+<section class="tree-section" id="tree">
+
+  <div class="section-heading">
+    <div>
+      <div class="eyebrow">GROWING TOGETHER</div>
+      <h2>Our <em>Friends Tree.</em></h2>
+    </div>
+
+    <p>
+      Different roots. Different stories.<br>
+      One beautiful place to belong.
+    </p>
+  </div>
+
+  <div class="tree-stage">
+
+    <div class="tree-glow"></div>
+
+    <svg class="tree-art" viewBox="0 0 900 560">
+
+      <defs>
+        <linearGradient id="trunk" x1="0" x2="1">
+          <stop stop-color="#76513f"/>
+          <stop offset=".5" stop-color="#c18a65"/>
+          <stop offset="1" stop-color="#563c39"/>
+        </linearGradient>
+
+        <radialGradient id="leaf">
+          <stop stop-color="#c4f1c2"/>
+          <stop offset=".7" stop-color="#6dbb9b"/>
+          <stop offset="1" stop-color="#377d75"/>
+        </radialGradient>
+      </defs>
+
+      <path
+        d="M430 510 C438 430 410 370 425 310
+        C390 265 320 245 275 180
+        M435 355 C480 290 535 270 590 195
+        M420 320 C365 285 360 220 370 150
+        M450 310 C490 235 475 170 500 110
+        M425 390 C365 360 315 335 270 300
+        M450 400 C515 365 570 340 640 290"
+        fill="none"
+        stroke="url(#trunk)"
+        stroke-width="29"
+        stroke-linecap="round"
+      />
+
+      <g id="canopy">
+        <circle cx="275" cy="180" r="92" fill="url(#leaf)" opacity=".13"/>
+        <circle cx="370" cy="145" r="105" fill="url(#leaf)" opacity=".17"/>
+        <circle cx="500" cy="110" r="100" fill="url(#leaf)" opacity=".16"/>
+        <circle cx="590" cy="195" r="100" fill="url(#leaf)" opacity=".15"/>
+        <circle cx="270" cy="300" r="90" fill="url(#leaf)" opacity=".12"/>
+        <circle cx="640" cy="290" r="90" fill="url(#leaf)" opacity=".12"/>
+      </g>
+
+      <g id="leafDots"></g>
+
+    </svg>
+
+    <div class="friend-cloud" id="friendCloud"></div>
+
+    <div class="tree-caption">
+      ✦ A little branch for everyone who matters.
+    </div>
+
+  </div>
+
+  <div class="tree-bottom">
+
+    <span>
+      <b id="friendCount">0</b> friends growing here
+    </span>
+
+    <button class="outline-btn" id="addFriend">
+      + Plant a New Leaf
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- MEMORIES -->
+
+<section class="moments-section" id="moments">
+
+  <div class="section-heading">
+    <div>
+      <div class="eyebrow">THE LITTLE THINGS</div>
+      <h2>Moments that <em>stay.</em></h2>
+    </div>
+
+    <p>
+      Because the best memories<br>
+      are made with your people.
+    </p>
+  </div>
+
+  <div class="moments-grid">
+
+    <article class="moment-card moment-large">
+
+      <div class="moment-art art-sunset">
+        <span class="sun"></span>
+        <span class="hill hill-a"></span>
+        <span class="hill hill-b"></span>
+        <span class="art-word">golden hours</span>
+      </div>
+
+      <div class="moment-meta">
+        <span>01 / THE UNPLANNED</span>
+        <h3>One more hour, one more story.</h3>
+        <p>Those evenings that somehow become unforgettable.</p>
+      </div>
+
+    </article>
+
+
+    <article class="moment-card">
+
+      <div class="moment-art art-night">
+        <span class="moon"></span>
+        <span class="stars">✦ · ✧ · ✦</span>
+        <span class="art-word">midnight talks</span>
+      </div>
+
+      <div class="moment-meta">
+        <span>02 / THE DEEP TALKS</span>
+        <h3>Are you still awake?</h3>
+        <p>And suddenly it's 3 AM.</p>
+      </div>
+
+    </article>
+
+
+    <article class="moment-card">
+
+      <div class="moment-art art-confetti">
+        <span class="confetti-text">HAHA<br>HAHA</span>
+        <span class="art-word">the silly days</span>
+      </div>
+
+      <div class="moment-meta">
+        <span>03 / THE CHAOS</span>
+        <h3>Nothing makes sense. Perfect.</h3>
+        <p>The jokes nobody else understands.</p>
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- QUOTE SECTION -->
+
+<section class="quote-section" id="about">
+
+  <div class="quote-mark">“</div>
+
+  <blockquote>
+    Friendship isn't about being inseparable.
+    <br>
+    It's about being <em>connected,</em>
+    wherever life takes us.
+  </blockquote>
+
+  <div class="quote-rule"></div>
+
+  <p>KEEP GROWING. KEEP SHOWING UP.</p>
+
+  <div class="dancing-words">
+    <span>always</span>
+    <span>better</span>
+    <span>together</span>
+    <span>✦</span>
+  </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+  <a class="brand" href="#">✦ Our Little Universe</a>
+
+  <span>Made of memories & a little bit of magic.</span>
+
+  <span>© <span id="year"></span></span>
+
+</footer>
+
+
+<!-- ADD FRIEND POPUP -->
+
+<div class="modal-backdrop" id="modal">
+
+  <form class="friend-modal" id="friendForm">
+
+    <button type="button" class="modal-close" id="closeModal">
+      ×
+    </button>
+
+    <div class="eyebrow">A NEW LITTLE LIGHT</div>
+
+    <h2>Plant a <em>new leaf.</em></h2>
+
+    <p>Add someone who makes your world brighter.</p>
+
+    <label for="friendName">Friend's Name</label>
+
+    <input
+      id="friendName"
+      maxlength="24"
+      placeholder="Enter friend's name"
+      required
+    >
+
+    <label for="friendNote">A Little Note</label>
+
+    <input
+      id="friendNote"
+      maxlength="70"
+      placeholder="Something special about them..."
+    >
+
+    <button class="primary-btn submit-btn" type="submit">
+      Add To Our Tree ✦
+    </button>
+
+  </form>
+
+</div>
+
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+```
